@@ -424,7 +424,7 @@ export class SetDeviceStatus extends MessageBase {
 }
 
 export class SetSequence extends MessageBase {
-    static size = 32;
+    static size = 29;
 
     static fields = {
         sequence: ["int", 1],

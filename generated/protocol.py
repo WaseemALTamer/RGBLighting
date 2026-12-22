@@ -358,7 +358,7 @@ class SetSequence(MessageBase):
     color_four: int = 0
     color_five: int = 0
 
-    __size__ = 32
+    __size__ = 29
     __fields__ = {
         "sequence":    (int, 1),
         "speed":       (float, 4),

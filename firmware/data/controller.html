@@ -857,7 +857,7 @@
                         <div class="field-grid">
                             <div class="field">
                                 <label for="transition">Transition duration (seconds)</label>
-                                <input id="transition" type="number" min="0" max="60" step=".1" value="5">
+                                <input id="transition" type="number" min="0" max="60" step=".1" value="3">
                             </div>
                             <div class="field">
                                 <label for="ledCount">LED strip length</label>
@@ -918,11 +918,11 @@
                             <input id="hexColor" type="text" value="#ffc0c0" maxlength="7" spellcheck="false">
                         </div>
                         <div class="swatches" aria-label="Color presets">
+                            <button class="swatch" data-color="#FFAC55" style="background:#FFAC55" title="Amber"></button>
                             <button class="swatch" data-color="#ffc0c0" style="background:#ffc0c0" title="Lime"></button>
                             <button class="swatch" data-color="#ffc000" style="background:#ffc000" title="Ice"></button>
                             <button class="swatch" data-color="#ff00c0" style="background:#ff00c0" title="Violet"></button>
-                            <button class="swatch" data-color="#ffc0c0" style="background:#ffc0c0" title="Rose"></button>
-                            <button class="swatch" data-color="#FFAC55" style="background:#FFAC55" title="Amber"></button>
+                            <button class="swatch" data-color="#6200ff" style="background:#6200ff" title="Rose"></button>
                             <button class="swatch" data-color="#FFFFFF" style="background:#FFFFFF" title="White"></button>
                             <button class="swatch" data-color="#000000" style="background:#000000" title="Off"></button>
                         </div>
@@ -1365,7 +1365,7 @@
                 sendCommand(ContentType.SET_BRIGHTNESS, payload, 'Brightness')
             }
             function zeroBrightness() {
-                const payload = concat(intLE(0, 1), floatLE(getDuration('transition')));
+                const payload = concat(intLE(0, 1), floatLE(1.0));
 
                 sendCommand(ContentType.SET_BRIGHTNESS, payload, 'Lights off');
             }

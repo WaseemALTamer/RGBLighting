@@ -398,7 +398,7 @@ const uint8_t *set_device_status_decode(SetDeviceStatus *msg, const uint8_t *buf
 
 uint8_t *set_sequence_encode(const SetSequence *msg, uint8_t *buffer, size_t *buffer_size)
 {
-    if (*buffer_size < 32)
+    if (*buffer_size < 29)
         return NULL;
 
     size_t offset = 0;
@@ -439,7 +439,7 @@ const uint8_t *set_sequence_decode(SetSequence *msg, const uint8_t *buffer, size
 {
     if (msg == NULL || buffer == NULL || buffer_size == NULL)
         return NULL;
-    if (*buffer_size < 32)
+    if (*buffer_size < 29)
         return NULL;
 
     size_t offset = 0;
