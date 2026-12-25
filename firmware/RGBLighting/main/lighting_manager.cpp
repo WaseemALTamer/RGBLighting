@@ -125,7 +125,7 @@ namespace LightingManager{
         FastLED.setBrightness(255); // i control the brightness with my code not through the library
 
         brightness_animation.add_callback(on_brightness_animation_callback);
-
+        brightness_animation.damping = 1.0f;
 
 
         // add the trigger function

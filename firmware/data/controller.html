@@ -1,4 +1,12 @@
 <!doctype html>
+<head>
+    <title>Nova</title>
+    <link rel="icon" type="image/png" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+    <meta name="apple-mobile-web-app-title" content="Nova">
+</head>
+
+
 <html lang="en">
     <head>
         <meta charset="utf-8">
@@ -13,8 +21,8 @@
                 --line: #252e3d;
                 --muted: #8792a5;
                 --text: #eef3fb;
-                --accent: #a4f06b;
-                --accent2: #c2ff92;
+                --accent: #b06bf0;
+                --accent2: #b06bf0;
                 --danger: #ff6d7a
             }
 
@@ -24,7 +32,7 @@
 
             body {
                 margin: 0;
-                background: radial-gradient(ellipse at 70% -15%,#243524 0,transparent 38%),var(--bg);
+                background: var(--bg);
                 color: var(--text);
                 font: 14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;
                 min-height: 100vh
@@ -387,7 +395,7 @@
             .color-well {
                 height: 92px;
                 border-radius: 14px;
-                background: #ffc0c0;
+                background: #FFAC55;
                 box-shadow: inset 0 0 0 1px #ffffff22,0 8px 30px #ffc0c024;
                 position: relative;
                 overflow: hidden
@@ -903,19 +911,19 @@
                                 </div>
                                 <div class="rgb-line">
                                     <label class="g" for="green">G</label>
-                                    <input class="range" id="green" type="range" min="0" max="255" value="192">
-                                    <output id="greenVal">192</output>
+                                    <input class="range" id="green" type="range" min="0" max="255" value="172">
+                                    <output id="greenVal">172</output>
                                 </div>
                                 <div class="rgb-line">
                                     <label class="b" for="blue">B</label>
-                                    <input class="range" id="blue" type="range" min="0" max="255" value="192">
-                                    <output id="blueVal">192</output>
+                                    <input class="range" id="blue" type="range" min="0" max="255" value="85">
+                                    <output id="blueVal">85</output>
                                 </div>
                             </div>
                         </div>
                         <div class="field">
                             <label for="hexColor">HEX color</label>
-                            <input id="hexColor" type="text" value="#ffc0c0" maxlength="7" spellcheck="false">
+                            <input id="hexColor" type="text" value="#FFAC55" maxlength="7" spellcheck="false">
                         </div>
                         <div class="swatches" aria-label="Color presets">
                             <button class="swatch" data-color="#FFAC55" style="background:#FFAC55" title="Amber"></button>
