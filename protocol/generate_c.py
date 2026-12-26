@@ -365,3 +365,15 @@ if __name__ == "__main__":
 
     shutil.copy(protocol_python_path, protocol_python_copy_path)
 
+
+    # this will generate it at the place that it needs to be so you
+    # dont have to move it around from the generated folder 
+    header_file_path = os.path.join("firmware", "RGBLighting", "main", "protocol.h")
+    implementation_file_path = os.path.join("firmware", "RGBLighting","protocol.c")
+
+    with open(header_file_path, "w") as f:
+        f.write(generated_h)
+
+    with open(implementation_file_path, "w") as f:
+        f.write(generated_c)
+

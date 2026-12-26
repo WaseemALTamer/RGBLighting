@@ -341,3 +341,16 @@ if __name__ == "__main__":
 
     with open(implementation_file_path, "w") as f:
         f.write(generated_c)
+
+    # this will generate it at the place that it needs to be so you
+    # dont have to move it around from the generated folder
+
+    header_file_path = os.path.join("firmware", "RGBLighting", "main", "protocol_event_dispatcher.h")
+    implementation_file_path = os.path.join("firmware", "RGBLighting", "main", "protocol_event_dispatcher.cpp")
+
+
+    with open(header_file_path, "w") as f:
+        f.write(generated_h)
+
+    with open(implementation_file_path, "w") as f:
+        f.write(generated_c)

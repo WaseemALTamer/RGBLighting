@@ -450,3 +450,10 @@ if __name__ == "__main__":
 
     with open(js_file_path, "w") as f:
         f.write(generated_js)
+
+    # this will generate it at the place that it needs to be so you
+    # dont have to move it around from the generated folder 
+    js_file_path = os.path.join("firmware", "data", "protocol.js")
+
+    with open(js_file_path, "w") as f:
+        f.write(generated_js)
