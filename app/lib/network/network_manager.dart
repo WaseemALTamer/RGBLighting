@@ -1,12 +1,10 @@
 
 import 'dart:io' as io;
 import 'dart:typed_data';
-
 import 'package:crclib/catalog.dart';
 
+
 class NetworkManager {
-	int port = 39394;
-	String broadcastAddress = '255.255.255.255';
 
 	io.RawDatagramSocket? _socket;
 
@@ -24,7 +22,7 @@ class NetworkManager {
 
 
 
-	void sendData(Uint8List data) {
+	void sendData(Uint8List data, String ip_address, int port) {
 		if (_socket == null) {
 			return;
 		}
@@ -43,11 +41,11 @@ class NetworkManager {
 
 		_socket!.send(
 			bytesCrc,
-			io.InternetAddress(broadcastAddress),
+			io.InternetAddress(ip_address),
 			port,
 		);
 
-		//print('Sent $sent bytes to $broadcastAddress:$port');
+		//print('Sent $sent bytes to $ipAddress:$port');
 	}
 
 	// Close UDP socket

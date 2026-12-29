@@ -218,6 +218,6 @@ if __name__ == "__main__":
     # this will generate it at the place that it needs to be so you
     # dont have to move it around from the generated folder
 
-    dart_file_path = os.path.join("app", "lib", "protocol.dart")
+    dart_file_path = os.path.join("app", "lib", "network", "protocol.dart")
     with open(dart_file_path, "w") as f:
         f.write(generated_data)
