@@ -531,7 +531,8 @@ build.bat
 ### Flashing Firmware
 
 ```bash
-upload.bat
+upload.bat # edit the update to point to your esp32 serial port
+upload_data.bat # edit the update to point to your esp32 serial port
 ```
 
 ### Running Tests
