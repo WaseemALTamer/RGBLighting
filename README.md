@@ -460,10 +460,6 @@ Gentle pulsing brightness effect, perfect for ambient lighting.
 
 ### LED Controller
 ![LED Manager](Docs/Other/LedManager.png)
-
-### Python SDK Integration
-![Python SDK](Docs/python_sdk.png)
-
 ---
 
 ## Configuration
