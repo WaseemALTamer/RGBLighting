@@ -1,6 +1,6 @@
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:app/protocol.dart';
+import 'package:app/network/protocol.dart';
 import 'dart:typed_data';
 
 void main() {
