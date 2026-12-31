@@ -31,12 +31,12 @@ namespace Config{
 
     void init(){
         //strncpy(name, "New Name", sizeof(name));
-        strncpy(name, "WASEEM-RGB", sizeof(name));
+        strncpy(name, MDNS_NAME, sizeof(name));
         name[sizeof(name) - 1] = '\0';
 
         // add the newtork data they are not changable for now at least
-        strncpy(network_ssid, "Waseem", sizeof(network_ssid));
-        strncpy(network_password, "Waseem16102005", sizeof(network_password));
+        strncpy(network_ssid, WIFI_SSID, sizeof(network_ssid));
+        strncpy(network_password, WIFI_PASSWORD, sizeof(network_password));
 
         // adding the null treminator just in case 
         network_ssid[sizeof(network_ssid) - 1] = '\0';

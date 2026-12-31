@@ -467,16 +467,13 @@ Gentle pulsing brightness effect, perfect for ambient lighting.
 ### Firmware Configuration (`config.h`)
 
 ```cpp
-#define LED_PIN 13              // GPIO pin connected to LED data line
+#define LED_PIN 18              // GPIO pin connected to LED data line
 #define LEDS_NUMBER 60          // Number of LEDs in strip
-#define COLOR_ORDER GRB         // Color order (GRB, RGB, BRG, etc.)
-#define BRIGHTNESS 200          // Global brightness (0-255)
+
 
 #define WIFI_SSID "YourNetwork"
 #define WIFI_PASSWORD "YourPassword"
 #define MDNS_NAME "novarbg"     // mDNS hostname (novarbg.local)
-
-#define UPDATE_RATE 100         // Update frequency (Hz)
 ```
 
 ### App Configuration (`settings.dart`)

@@ -10,6 +10,9 @@
 #define LED_MAX_CALLBACKS 1
 #define SEQUENCE_MAX_STEPS 50
 
+#define MDNS_NAME "Nova-RGB"
+#define WIFI_SSID "YourNetwork"
+#define WIFI_PASSWORD "YourPassword"
 
 
 
