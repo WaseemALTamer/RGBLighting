@@ -201,23 +201,3 @@ final Map<int, MessageBase Function()> messageTypeRegistry = {{
     {registry}
 }};
 '''
-
-
-if __name__ == "__main__":
-    folder = "generated"
-    os.makedirs(folder, exist_ok=True)
-
-    generated_data = build_source()
-
-    dart_file_path = os.path.join(folder, "protocol.dart")
-
-    with open(dart_file_path, "w") as f:
-        f.write(generated_data)
-
-
-    # this will generate it at the place that it needs to be so you
-    # dont have to move it around from the generated folder
-
-    dart_file_path = os.path.join("app", "lib", "network", "protocol.dart")
-    with open(dart_file_path, "w") as f:
-        f.write(generated_data)

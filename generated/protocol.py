@@ -413,7 +413,6 @@ class RGBStream(MessageBase):
     starting_led:int = 0
     transition_duration:float = 0
 
-    
     # we dont include the content type
     content:BytesStream = None # you are expected to build the stream your self
 

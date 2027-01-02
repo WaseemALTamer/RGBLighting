@@ -342,38 +342,3 @@ for _class in message_classes:
     generated_c += generate_encoder(_class) + "\n" * 2
     generated_c += generate_decoder(_class) + "\n" * 2
 
-
-
-
-if __name__ == "__main__":
-
-    folder = "generated"
-    os.makedirs(folder, exist_ok=True)
-
-    header_file_path = os.path.join(folder, "protocol.h")
-    implementation_file_path = os.path.join(folder, "protocol.c")
-
-
-    with open(header_file_path, "w") as f:
-        f.write(generated_h)
-
-    with open(implementation_file_path, "w") as f:
-        f.write(generated_c)
-
-    protocol_python_path = os.path.join(BASE_DIR, "protocol.py")
-    protocol_python_copy_path = os.path.join(folder, "protocol.py")
-
-    shutil.copy(protocol_python_path, protocol_python_copy_path)
-
-
-    # this will generate it at the place that it needs to be so you
-    # dont have to move it around from the generated folder 
-    header_file_path = os.path.join("firmware", "RGBLighting", "main", "protocol.h")
-    implementation_file_path = os.path.join("firmware", "RGBLighting","protocol.c")
-
-    with open(header_file_path, "w") as f:
-        f.write(generated_h)
-
-    with open(implementation_file_path, "w") as f:
-        f.write(generated_c)
-
