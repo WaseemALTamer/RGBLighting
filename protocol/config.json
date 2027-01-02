@@ -2,16 +2,16 @@
     "generated_folder": "generated",
     "outputs": {
         "genearte_js": [
-            "T/data"
+            "firmware/data"
         ],
         "generate_dart": [
            
         ],
         "generate_c": [
-            "T/RGBLighting/main"
+            "firmware/RGBLighting/main"
         ],
         "generate_event_handler_embeded_cpp": [
-            "T/RGBLighting/main"
+            "firmware/RGBLighting/main"
         ]
     }
 }
