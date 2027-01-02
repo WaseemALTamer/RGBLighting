@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NovaLighting.Android/NovaLighting.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="NovaLighting.Desktop/NovaLighting.Desktop.csproj" />
+  <Project Path="NovaLighting/NovaLighting.csproj" />
+</Solution>
